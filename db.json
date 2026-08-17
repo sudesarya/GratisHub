@@ -1,0 +1,98 @@
+{
+  "roles": [
+    {
+      "id": "1",
+      "roleName": "Musteri",
+      "description": "Alışveriş Yapar"
+    }
+  ],
+  "users": [
+    {
+      "id": "1",
+      "username": "dursun",
+      "password": "123",
+      "roleId": 1,
+      "name": " Dursun Akaslan"
+    },
+    {
+      "id": "2",
+      "username": "misafir",
+      "password": "123",
+      "roleId": 1,
+      "name": "Misafir Kullanıcı"
+    }
+  ],
+  "entries": [
+    {
+      "id": "6604",
+      "userId": "1",
+      "islem": "Sisteme Giriş Yaptı",
+      "zaman": "15.01.2026 23:25:26"
+    },
+    {
+      "id": "89c9",
+      "userId": "1",
+      "islem": "Sipariş Oluşturuldu. Tutar: 560 TL",
+      "zaman": "15.01.2026 23:25:40"
+    },
+    {
+      "id": "2503",
+      "userId": "1",
+      "islem": "Sistemden Çıkış Yaptı",
+      "zaman": "15.01.2026 23:25:47"
+    },
+    {
+      "id": "df34",
+      "userId": "2",
+      "islem": "Sisteme Giriş Yaptı",
+      "zaman": "16.01.2026 10:46:26"
+    },
+    {
+      "id": "49bb",
+      "userId": "1",
+      "islem": "Sisteme Giriş Yaptı",
+      "zaman": "16.01.2026 11:45:54"
+    }
+  ],
+  "urunler": [
+    {
+      "id": "1",
+      "baslik": "Loreal Şampuan",
+      "fiyat": 150,
+      "resim": "/resimler/sampuan.jpeg"
+    },
+    {
+      "id": "2",
+      "baslik": "Maybelline Ruj",
+      "fiyat": 250,
+      "resim": "/resimler/ruj.jpeg"
+    },
+    {
+      "id": "3",
+      "baslik": "Nivea Krem",
+      "fiyat": 80,
+      "resim": "/resimler/krem.jpeg"
+    },
+    {
+      "id": "4",
+      "baslik": "Diş Fırçası",
+      "fiyat": 30,
+      "resim": "/resimler/firca.jpeg"
+    },
+    {
+      "id": "5",
+      "baslik": "Parfüm",
+      "fiyat": 450,
+      "resim": "/resimler/parfum.jpeg"
+    }
+  ],
+  "sepet": [
+    {
+      "id": "4",
+      "baslik": "Diş Fırçası",
+      "fiyat": 30,
+      "resim": "/resimler/firca.jpeg",
+      "adet": 1
+    }
+  ]
+}
